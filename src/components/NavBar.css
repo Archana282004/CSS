@@ -1,0 +1,44 @@
+
+.navbar {
+    color: white;
+    padding: 20px;
+    border-width: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-style: solid;
+    border-width: 1px;
+    background-image: url("./background.jpeg");
+}
+
+.ulist {
+    list-style-type: none;
+    display: flex;
+    justify-content: flex-end;
+    margin: 20px;
+
+}
+.list{
+    padding-left: 20px;
+    background: linear-gradient(to right, rgb(79, 140, 190), white);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.link:hover {
+  text-decoration:underline;
+  text-decoration-color:rgb(79, 140, 190);
+}
+.link{
+    text-decoration: none;
+    color:white
+}
+.link.active {
+  text-decoration: underline;
+  text-decoration-color: azure;
+}
+.head {
+  background: linear-gradient(to right, rgb(79, 140, 190), white);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
